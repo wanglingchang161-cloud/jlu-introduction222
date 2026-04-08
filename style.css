@@ -1,0 +1,196 @@
+/* 全局重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft YaHei", "SimSun", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 头部 */
+.header {
+  background-color: #00468a; /* 吉大蓝 */
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+.header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+.header p {
+  font-size: 16px;
+  opacity: 0.9;
+  letter-spacing: 1px;
+}
+
+/* 导航 */
+.nav {
+  background-color: #003366;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+.nav li {
+  padding: 15px 25px;
+}
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+.nav a:hover {
+  color: #ffd700;
+}
+
+/* ------------------------------
+   劳动节横幅（正式美观升级版）
+------------------------------ */
+.labor-day-banner {
+  width: 100%;
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.labor-day-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.85) contrast(1.1);
+  transition: transform 0.8s ease;
+}
+.labor-day-banner:hover img {
+  transform: scale(1.03);
+}
+.labor-day-mask {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  /* 融合吉大蓝与劳动节庄重红的渐变 */
+  background: linear-gradient(135deg, rgba(0, 51, 102, 0.75) 0%, rgba(138, 30, 30, 0.45) 100%);
+  z-index: 1;
+}
+.labor-day-text {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+  width: 90%;
+  max-width: 1000px;
+}
+.labor-day-text h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.6);
+  letter-spacing: 4px;
+}
+.labor-day-text p {
+  font-size: 22px;
+  font-weight: 300;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+/* 响应式：手机端 */
+@media (max-width: 768px) {
+  .labor-day-banner { height: 280px; }
+  .labor-day-text h2 { font-size: 28px; letter-spacing: 2px; }
+  .labor-day-text p { font-size: 16px; }
+  .nav ul { flex-direction: column; padding: 10px 0; }
+  .nav li { padding: 8px 0; text-align: center; }
+}
+
+/* 原有欢迎横幅 */
+.banner {
+  background-color: #e6f0fa;
+  text-align: center;
+  padding: 25px 0;
+  margin-bottom: 30px;
+  color: #00468a;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+.banner h2 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* 内容区 */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+.section {
+  background: white;
+  padding: 30px 40px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.section h1 {
+  color: #00468a;
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-left: 5px solid #00468a;
+  padding-left: 15px;
+}
+.section h2 {
+  color: #00468a;
+  font-size: 22px;
+  margin: 25px 0 15px;
+}
+.section p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #444;
+  text-align: justify;
+}
+.section ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+  color: #444;
+}
+.section li {
+  margin-bottom: 8px;
+}
+.contact-info p {
+  margin-bottom: 10px;
+}
+.news-item {
+  padding: 15px 0;
+  border-bottom: 1px dashed #ccc;
+  color: #333;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+.news-item:hover {
+  color: #00468a;
+}
+.news-item:last-child {
+  border-bottom: none;
+}
+
+/* 底部 */
+.footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
